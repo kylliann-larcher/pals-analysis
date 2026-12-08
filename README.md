@@ -1,58 +1,33 @@
-# 🧬 PALS Analysis
+# Pals Analysis · analyse des données de Palworld
 
-A Python-based pipeline for processing, analyzing, and visualizing scientific or experimental data.  
-This repository delivers flexible scripts and notebooks for exploring datasets, performing statistical analysis, and automating reporting.
+🇫🇷 [Français](#français) · 🇬🇧 [English](#english)
 
----
+## Français
 
-## 🚀 Project Overview
+Projet d'école réalisé en équipe à La Plateforme_ (Marseille) : nettoyer et analyser les données du jeu vidéo Palworld pour répondre à des questions concrètes de joueur.
 
-PALS Analysis offers modular tools to streamline the end-to-end workflow in data science and analytics projects.
-It focuses on:
-- Parsing and cleaning raw data
-- Performing exploratory data analysis (EDA)
-- Visualizing key statistical results
-- Supporting reproducibility and automation in research
+### Démarche (`notebook.ipynb`)
 
-The codebase is well-documented and suited to both experimentation and production dataset analysis.
+1. **Compréhension des données** : 6 tables (attributs de combat, zones d'apparition, compétences de travail, boss de tour, boss ordinaires, attributs cachés).
+2. **Nettoyage de chaque table** : valeurs manquantes, noms de colonnes normalisés, doublons supprimés, tables mal orientées remises dans le bon sens. Les tables propres sont sauvegardées.
+3. **18 questions d'analyse** : distributions (taille, catégorie, points de vie, rareté, consommation de nourriture), les 10 Pals les plus puissants, corrélations entre attributs de combat, effet de la rareté, lien entre taille, vitesse et efficacité au combat, équipe équilibrée de 5 Pals, compétences de travail les plus et les moins répandues, Pals adaptés au travail de nuit.
+4. **Base de données** : schéma SQL des tables pour MySQL (`data/palworld_database.sql`).
 
----
+### Stack
 
-## 📦 Repository Structure
+Python, Pandas, Matplotlib, Seaborn, Jupyter, SQL (MySQL).
 
-- **`/src/`** — Core Python modules for data processing, cleaning, and analysis routines.
-- **`/notebooks/`** — Jupyter notebooks for demonstrations, experiments, and result visualization.
-- **`requirements.txt`** — List of Python dependencies for a straightforward setup.
-- **`README.md`** — This documentation.
-- **`data/`** — Folder for input datasets and exported outputs (excluded in `.gitignore` for privacy).
+## English
 
----
+School team project at La Plateforme_ (Marseille): clean and analyse data from the video game Palworld to answer concrete player questions.
 
-## 🛠️ Technologies & Methodologies
+### Approach (`notebook.ipynb`)
 
-- **Python** — Core scripting for all analysis and automation.
-- **Jupyter Notebook** — Interactive data exploration and result reporting.
-- **Pandas, NumPy** — Data wrangling and analysis.
-- **Matplotlib, Seaborn** — Graphical data visualization.
-- **Scikit-learn** — Statistical methods and machine learning (as needed).
+1. **Understanding the data**: 6 tables (combat attributes, spawn areas, work skills, tower bosses, regular bosses, hidden attributes).
+2. **Cleaning each table**: missing values, normalised column names, duplicates removed, transposed tables put back in shape. Clean tables are saved.
+3. **18 analysis questions**: distributions (size, category, hit points, rarity, food consumption), the 10 strongest Pals, correlations between combat attributes, effect of rarity, links between size, speed and combat efficiency, a balanced team of 5 Pals, most and least common work skills, Pals suited to night work.
+4. **Database**: SQL schema of the tables for MySQL (`data/palworld_database.sql`).
 
----
+### Stack
 
-## 🧠 Skills & Concepts Highlighted
-
-- Data preprocessing: cleaning, normalization, and validation  
-- Statistical exploration and pattern discovery  
-- Data visualization for interpretability  
-- Automation of routine analytic tasks  
-- Reproducible data science workflows
-
----
-
-## 📂 Example Use Cases
-
-- Scientific experimental dataset analysis
-- Data reporting for research teams
-- Automated statistical checks in a development pipeline
-- Educational demonstrations for data science courses
-
----
+Python, Pandas, Matplotlib, Seaborn, Jupyter, SQL (MySQL).
